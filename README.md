@@ -1,51 +1,74 @@
-# 🧠 Healthcare AI Copilot (Databricks + RAG + ML)
+# 🧠 Healthcare AI Copilot
 
-## 🚀 Overview
-Built an end-to-end AI system for predicting patient readmission risk and generating explainable insights using Databricks, Machine Learning, and a RAG-based AI Copilot.
+An end-to-end AI-powered application that analyzes patient data and provides insights on hospital readmission risk.
 
----
+## 🚀 Features
+
+* 🔍 Identify high-risk patients using ML predictions
+* 📊 Analyze trends by region and age
+* 💬 Chat-style interface (Streamlit UI)
+* ⚡ FastAPI backend for real-time responses
+* 🔗 Modular architecture (UI + API + Data)
 
 ## 🏗️ Architecture
-Databricks → ML Model → FastAPI → Streamlit UI
 
----
+User (Streamlit UI) → FastAPI Backend → ML Predictions (CSV / Databricks)
 
-## ⚙️ Features
-- Patient readmission prediction (Random Forest)
-- Feature engineering using PySpark
-- Databricks SQL dashboard
-- AI Copilot with RAG-based explanations
-- FastAPI backend
-- Streamlit Chat UI
+## 📂 Project Structure
 
----
+```
+Healthcare-AI-Copilot/
+│── app.py                # Streamlit UI
+│── api.py                # FastAPI backend
+│── data/
+│   └── healthcare_predictions.csv
+│── notebooks/
+│   └── healthcare_pipeline.py
+│── requirements.txt
+│── README.md
+```
 
-## 📊 Dashboard
-- Risk distribution
-- Age-based risk
-- Diagnosis insights
+## ▶️ Run Locally
 
----
+### 1. Install dependencies
 
-## 🧠 AI Copilot
-- Explains patient risk
-- Identifies key factors
-- Suggests improvements
+```
+pip install -r requirements.txt
+```
 
----
+### 2. Start API
 
-## 🛠️ Tech Stack
-- Databricks (Delta Lake, PySpark)
-- Python
-- FastAPI
-- Streamlit
-- FAISS (Vector Search)
-- RAG Architecture
-
----
-
-## ▶️ How to Run
-
-### 1. Start API
-```bash
+```
 uvicorn api:app --reload --port 8001
+```
+
+### 3. Start UI
+
+```
+streamlit run app.py
+```
+
+## 💡 Example Queries
+
+* Who has high risk?
+* Show high risk by region
+* Age-based risk insights
+
+## 🔮 Future Improvements
+
+* Databricks integration (real-time predictions)
+* LLM-based explanations (RAG)
+* Deployment on AWS / Azure
+* Authentication & role-based dashboards
+
+## 🧑‍💻 Tech Stack
+
+* Python
+* FastAPI
+* Streamlit
+* Pandas
+* Databricks (planned)
+
+---
+
+⭐ If you like this project, give it a star!
