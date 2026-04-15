@@ -1,0 +1,6 @@
+patient_id,age,region,primary_diagnosis,prediction
+P0001,75,West,Diabetes,1
+P0002,45,East,Hypertension,0
+P0003,68,North,Heart Failure,1
+P0004,32,South,Flu,0
+P0005,80,West,Stroke,1
