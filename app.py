@@ -4,7 +4,7 @@ import requests
 st.title("🧠 Healthcare AI Copilot")
 
 # ✅ API endpoint (make sure this matches your port)
-API_URL = "http://127.0.0.1:8001/ask"
+API_URL = "https://healthcare-api.onrender.com/ask"
 
 # Store chat history
 if "history" not in st.session_state:
